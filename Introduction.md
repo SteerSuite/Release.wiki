@@ -101,12 +101,12 @@ steering ideas without re-inventing the entire infrastructure needed.
 
 SteerSuite created and architected by Shawn Singh.  
 
-**Primary Developers:  **
+**Primary Developers:**
 
 Glen Berseth   
 Mubbasir Kapadia (mubbasir)  
 
-**Research Team: ** 
+**Research Team:** 
 
 Glen Berseth   
 Brandon Haworth (m-brandon-haworth)
@@ -114,7 +114,7 @@ Muhammad Usman
 Mubbasir Kapadia (mubbasir)  
 Prof. Petros Faloutsos (pfal)  
 
-**Contributors: ** 
+**Contributors:** 
 
 Shawn Singh (shawnsin)  
 Brian Allen (vector)  
