@@ -99,30 +99,27 @@ steering ideas without re-inventing the entire infrastructure needed.
 ## Credits and Contact Information  
 
 
-SteerSuite created and architected by Shawn Singh.  
+SteerSuite created and architected by Shawn Singh.    
 
-**Primary Developers:**
-
+**Primary Developers:**  
 Glen Berseth   
 Mubbasir Kapadia (mubbasir)  
 
-**Research Team:** 
+**Research Team:**  
+Glen Berseth  
+Brandon Haworth (m-brandon-haworth)  
+Muhammad Usman  
+Mubbasir Kapadia (mubbasir)   
+Prof. Petros Faloutsos (pfal)   
 
-Glen Berseth   
-Brandon Haworth (m-brandon-haworth)
-Muhammad Usman
-Mubbasir Kapadia (mubbasir)  
-Prof. Petros Faloutsos (pfal)  
-
-**Contributors:** 
-
+**Contributors:**   
 Shawn Singh (shawnsin)  
 Brian Allen (vector)  
 Prof. Glenn Reinman (reinman)  
 Billy Hewlett  
 Brian Hou  
 Tingyu Thomas Lin  
-
+  
 **We greatly appreaciate the generous time, thoughts, feedback, and help**
 **that we received from the following people:**
 
