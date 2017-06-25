@@ -1,7 +1,7 @@
 
-# Introduction
+# Introduction
     
-## What is SteerSuite?  
+## What is SteerSuite?
 
 SteerSuite is a suite of tools, code, and test cases for developing and
 evaluating steering behaviours. It provides an easy but powerful
@@ -27,7 +27,7 @@ SteerBench: 
 Benchmarks and scores simulations using a variety of benchmark
 techniques.
 
-## What can be done with SteerSuite?  
+## What can be done with SteerSuite?
 
 Some of the common tasks that are easily accomplished with SteerSuite
 include:  
@@ -40,7 +40,7 @@ OpenGL.
 Use the simulation engine for other, non-steering related purposes, for
 example, higher-level AI, or physical simulations for animation.
 
-## SteerSuite Features  
+## SteerSuite Features
 
 Current features include:  
 Works on Windows XP, Windows Vista, Linux, Solaris, and Mac OS X.
@@ -70,7 +70,7 @@ SteerSim, a stand-alone program that provides command-line, openGL, and
 Qt user interfaces.
 Several examples of steering AI, including our own steering algorithms.
 
-## Why SteerSuite?  
+## Why SteerSuite?
 
 When it was first started, SteerSuite was originally created to
 facilitate more rigorous evaluation of steering AI, and to facilitate
@@ -96,8 +96,7 @@ OpenSteer
 so that developers have an environment to quickly and easily prototype
 steering ideas without re-inventing the entire infrastructure needed.
 
-## Credits and Contact Information  
-
+## Credits and Contact Information
 
 SteerSuite created and architected by Shawn Singh.    
 
